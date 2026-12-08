@@ -14,14 +14,14 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Abhinand Shah — GIS Analyst & Geomatics Engineer">
   <meta property="og:description" content="Spatial analysis, cartography and web mapping portfolio — GIS Analyst based in Nepal.">
-  <meta property="og:image" content="https://abhinandshah.com.np/images/og-cover.jpg">
+  <meta property="og:image" content="https://abhinandshah.com.np/images/og-cover.webp">
   <meta property="og:url" content="https://abhinandshah.com.np/">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Abhinand Shah — GIS Analyst & Geomatics Engineer">
   <meta name="twitter:description" content="Spatial analysis, cartography and web mapping portfolio — GIS Analyst based in Nepal.">
-  <meta name="twitter:image" content="https://abhinandshah.com.np/images/og-cover.jpg">
+  <meta name="twitter:image" content="https://abhinandshah.com.np/images/og-cover.webp">
 
 
   <!-- Icon font -->
@@ -50,7 +50,8 @@
   }
   </script>
 
-  <link rel="icon" href="images/favicon.png">
+  <link rel="icon" href="images/favicon.svg">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
 
   <!-- Fonts: Fraunces (display) + IBM Plex Sans (body) + IBM Plex Mono (coordinates/data) -->
@@ -68,9 +69,9 @@
   <header class="site-header" id="site-header">
     <div class="wrap header-inner">
       <a href="#top" class="brand" aria-label="Abhinand Shah — home">
-        <img src="images/logo-black.png" class="logo-img logo-light-theme" alt="Abhinand Shah logo" width="100" height="100">
+        <img src="images/logo-black.webp" class="logo-img logo-light-theme" alt="Abhinand Shah logo" width="100" height="100">
         <!-- Automatically turns white logo in dark mode and dark logo in light mode -->
-        <img src="images/logo.white.webp" class="logo-img logo-dark-theme" alt="Abhinand Shah logo" width="100" height="100">
+        <img src="images/logo-white.webp" class="logo-img logo-dark-theme" alt="Abhinand Shah logo" width="100" height="100">
       </a>
 
       <nav class="main-nav" aria-label="Primary">
@@ -113,8 +114,11 @@
       <div class="wrap hero-grid">
         <div class="hero-text">
           <p class="hero-kicker">GIS Analyst · Geomatics Engineer · Biratnagar, Nepal</p>
-          <h1>Turning spatial data<br>into decisions.</h1>
+          <h1>Turning spatial data into decisions.</h1>
+
+          <h5>Hey, I'm <strong>Abhinand Shah.</strong></h5>
           <p class="hero-lede">
+            
             I build municipal GIS platforms and cadastral mapping systems — from
             drone-based digitization through to the web map a planner actually opens.
             Most recently: a five-module WebGIS platform covering 39,575 cadastral
@@ -139,12 +143,22 @@
         </div>
 
         <div class="hero-map-frame" aria-hidden="false">
-          <div class="map-tick tick-nw"><span>26.47°N</span></div>
+
+
+          
+<script src="https://cdn.amcharts.com/lib/5/index.js"></script>
+<script src="https://cdn.amcharts.com/lib/5/map.js"></script>
+<script src="https://cdn.amcharts.com/lib/5/geodata/worldLow.js"></script>
+<script src="https://cdn.amcharts.com/lib/5/themes/Animated.js"></script>
+<script src="https://cdn.amcharts.com/lib/5/themes/Responsive.js"></script>
+<div id="chartdiv"></div>
+    
+          <!-- <div class="map-tick tick-nw"><span>26.47°N</span></div>
           <div class="map-tick tick-ne"><span>87.30°E</span></div>
           <div class="map-tick tick-sw"><span>87.24°E</span></div>
           <div class="map-tick tick-se"><span>26.43°N</span></div>
           <div id="hero-map" class="hero-map" role="img" aria-label="Interactive map centered on Biratnagar, Nepal"></div>
-          <p class="map-caption">Live map · Biratnagar, Koshi Province — pan and zoom</p>
+          <p class="map-caption">Live map · Biratnagar, Koshi Province — pan and zoom</p> -->
         </div>
       </div>
     </section>
@@ -207,7 +221,7 @@
         <div class="stat"><span class="stat-num">39,575</span><span class="stat-label">Cadastral parcels live in one WebGIS</span></div>
         <div class="stat"><span class="stat-num">423.1 km</span><span class="stat-label">Road network mapped &amp; classified</span></div>
         <div class="stat"><span class="stat-num">445+ km²</span><span class="stat-label">Georeferenced across 4 municipalities</span></div>
-        <div class="stat"><span class="stat-num">2</span><span class="stat-label">Municipalities on QR-coded house numbering</span></div>
+        <div class="stat"><span class="stat-num">4</span><span class="stat-label">Municipalities on QR-coded house numbering</span></div>
       </div>
     </section>
 
@@ -224,7 +238,7 @@
           <div class="fp-stage">
             <figure class="fp-figure">
               <button type="button" class="fp-main-btn" id="fp-main-btn" data-gallery="webgis" aria-label="Expand image to full screen">
-                <img id="fp-main-img" src="images/gallery/webgis-0-land-management.webp" alt="Spatial Wings WebGIS Land Management System showing 39,575 cadastral parcels over Biratnagar Municipality" width="1400" height="787" loading="lazy">
+                <img id="fp-main-img" src="images/gallery/webgis/webgis-0-land-management.webp" alt="Spatial Wings WebGIS Land Management System showing 39,575 cadastral parcels over Biratnagar Municipality" width="1400" height="787" loading="lazy">
                 <span class="fp-expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3H3v6M15 3h6v6M3 15v6h6M21 15v6h-6"/></svg>Expand</span>
               </button>
               <figcaption id="fp-caption"><strong>Land Management</strong> &mdash; 39,575 cadastral parcels, searchable by ward and kitta number</figcaption>
@@ -232,22 +246,22 @@
 
             <div class="fp-thumbs" role="group" aria-label="Choose a WebGIS screen">
               <button type="button" class="fp-thumb is-active" data-index="0" aria-pressed="true">
-                <img src="images/gallery/thumbs/webgis-0-land-management.webp" alt="" loading="lazy"><span>Land mgmt</span>
+                <img src="images/gallery/webgis/webgis-0-land-management.webp" alt="" loading="lazy"><span>Land mgmt</span>
               </button>
               <button type="button" class="fp-thumb" data-index="1" aria-pressed="false">
-                <img src="images/gallery/thumbs/webgis-1-dashboard.webp" alt="" loading="lazy"><span>Dashboard</span>
+                <img src="images/gallery/webgis/webgis-1-dashboard.webp" alt="" loading="lazy"><span>Dashboard</span>
               </button>
               <button type="button" class="fp-thumb" data-index="2" aria-pressed="false">
-                <img src="images/gallery/thumbs/webgis-2-house-numbering.webp" alt="" loading="lazy"><span>House no.</span>
+                <img src="images/gallery/webgis/webgis-2-house-numbering.webp" alt="" loading="lazy"><span>House no.</span>
               </button>
               <button type="button" class="fp-thumb" data-index="3" aria-pressed="false">
-                <img src="images/gallery/thumbs/webgis-3-road-network.webp" alt="" loading="lazy"><span>Roads</span>
+                <img src="images/gallery/webgis/webgis-3-road-network.webp" alt="" loading="lazy"><span>Roads</span>
               </button>
               <button type="button" class="fp-thumb" data-index="4" aria-pressed="false">
-                <img src="images/gallery/thumbs/webgis-4-weather.webp" alt="" loading="lazy"><span>Weather</span>
+                <img src="images/gallery/webgis/webgis-4-weather.webp" alt="" loading="lazy"><span>Weather</span>
               </button>
               <button type="button" class="fp-thumb" data-index="5" aria-pressed="false">
-                <img src="images/gallery/thumbs/webgis-5-login.webp" alt="" loading="lazy"><span>Login</span>
+                <img src="images/gallery/webgis/webgis-5-login.webp" alt="" loading="lazy"><span>Login</span>
               </button>
             </div>
           </div>
@@ -258,9 +272,9 @@
             <p class="fp-summary">A five-module municipal GIS platform covering land, addresses, surveys, roads and live weather, built end to end in Flask and Leaflet.</p>
 
             <ul class="fp-metrics" aria-label="Key figures">
-              <li><strong>39,575</strong><span>parcels</span></li>
-              <li><strong>423.1 km</strong><span>roads</span></li>
-              <li><strong>5</strong><span>modules</span></li>
+              <li><strong>39,575</strong><span>Parcels</span></li>
+              <li><strong>423.1 km</strong><span>Roads</span></li>
+              <li><strong>5</strong><span>Modules</span></li>
             </ul>
 
             <dl class="fp-facts">
@@ -296,9 +310,9 @@
         </div>
 
         <div class="project-grid">
-          <a class="ptile" href="images/gallery/georef-1.webp" data-gallery="georef">
+          <a class="ptile" href="images/gallery/georeferenc/georef-1.webp" data-gallery="georef">
             <span class="ptile-media">
-              <img src="images/projects/cadastral-georeferencing.webp" alt="Cadastral parcel boundaries georeferenced over drone orthoimagery" width="900" height="514" loading="lazy">
+              <img src="images/gallery/georeferenc/georef-1.webp" alt="Cadastral parcel boundaries georeferenced over drone orthoimagery" width="900" height="514" loading="lazy">
               <span class="ptile-count">2 images</span>
             </span>
             <span class="ptile-body">
@@ -308,21 +322,21 @@
             </span>
           </a>
 
-          <a class="ptile" href="images/gallery/house-1-bagmati-plate.webp" data-gallery="housenum">
+          <a class="ptile" href="images/gallery/houseno/house-1-bagmati-plate.webp" data-gallery="housenum">
             <span class="ptile-media">
-              <img src="images/projects/house-numbering-plate.webp" alt="QR-coded metric house number plate, Bagmati Municipality" width="434" height="415" loading="lazy">
+              <img src="images/gallery/houseno/house-1-bagmati-plate.webp" alt="QR-coded metric house number plate, Bagmati Municipality" width="434" height="415" loading="lazy">
               <span class="ptile-count">5 images</span>
             </span>
             <span class="ptile-body">
-              <span class="ptile-meta">Bagmati · Inaruwa</span>
+              <span class="ptile-meta">Bagmati · Inaruwa · Arjundhara · Shivasatakshi</span>
               <span class="ptile-title">Metric-based house numbering</span>
               <span class="ptile-desc">Digital address assignment with QR-coded plates, from the ArcMap numbering interface and attribute data to the finished plates.</span>
             </span>
           </a>
 
-          <a class="ptile" href="images/gallery/landuse-1-bagmati.webp" data-gallery="landuse">
+          <a class="ptile" href="images/gallery/landzone/landuse-1-bagmati.webp" data-gallery="landuse">
             <span class="ptile-media">
-              <img src="images/projects/landuse-zone-map.webp" alt="Printed land-use zoning map sheet, Bagmati Municipality" width="900" height="1272" loading="lazy">
+              <img src="images/gallery/landzone/landuse-1-bagmati.webp" alt="Printed land-use zoning map sheet, Bagmati Municipality" width="900" height="1272" loading="lazy">
               <span class="ptile-count">3 images</span>
             </span>
             <span class="ptile-body">
@@ -332,9 +346,9 @@
             </span>
           </a>
 
-          <a class="ptile" href="images/gallery/drone-1-digitization.webp" data-gallery="drone">
+          <a class="ptile" href="images/gallery/digitization/drone-1-digitization.webp" data-gallery="drone">
             <span class="ptile-media">
-              <img src="images/projects/drone-digitization.webp" alt="ArcMap digitization of roads, rivers and residential areas along the Butwal to Pokhara corridor" width="900" height="506" loading="lazy">
+              <img src="images/gallery/digitization/drone-1-digitization.webp" alt="ArcMap digitization of roads, rivers and residential areas along the Butwal to Pokhara corridor" width="900" height="506" loading="lazy">
               <span class="ptile-count">2 images</span>
             </span>
             <span class="ptile-body">
@@ -344,9 +358,9 @@
             </span>
           </a>
 
-          <a class="ptile" href="images/gallery/tole-1-audit.webp" data-gallery="tole">
+          <a class="ptile" href="images/gallery/publicaudit/tole-1-audit.webp" data-gallery="tole">
             <span class="ptile-media">
-              <img src="images/projects/tole-audit.webp" alt="Public audit meeting reviewing a printed map with local representatives" width="800" height="568" loading="lazy">
+              <img src="images/gallery/publicaudit/tole-1-audit.webp" alt="Public audit meeting reviewing a printed map with local representatives" width="800" height="568" loading="lazy">
               <span class="ptile-count">1 image</span>
             </span>
             <span class="ptile-body">
@@ -356,9 +370,9 @@
             </span>
           </a>
 
-          <a class="ptile" href="images/gallery/3d-1-settlement.webp" data-gallery="urban3d">
+          <a class="ptile" href="images/gallery/3d/3d-1-settlement.webp" data-gallery="urban3d">
             <span class="ptile-media">
-              <img src="images/projects/3d-urban-planning.webp" alt="3D settlement layout model for planned urban development" width="900" height="506" loading="lazy">
+              <img src="images/gallery/3d/3d-1-settlement.webp" alt="3D settlement layout model for planned urban development" width="900" height="506" loading="lazy">
               <span class="ptile-count">6 images</span>
             </span>
             <span class="ptile-body">
@@ -388,7 +402,7 @@
       
       <!-- Clickable YouTube Channel Logo -->
       <a href="https://www.youtube.com/@spatial_wings" target="_blank" rel="noopener" class="logo-link" aria-label="Visit Spatial Wings YouTube Channel">
-        <img src="images/spatialwings.png" class="content-logo" alt="Spatial Wings Logo" width="150" height="150">
+        <img src="images/spatialwings.webp" class="content-logo" alt="Spatial Wings Logo" width="150" height="150">
       </a>
 
       <!-- YouTube Badge (Now wrapped in a link so it is clickable too!) -->
@@ -408,9 +422,9 @@
         <div class="about-portrait">
           <h2>My Photo</h2>
           <div class="sheet-frame photo-frame">
-            <div class="map-tick tick-nw"><span>26.47°N</span></div>
-            <div class="map-tick tick-ne"><span>87.30°E</span></div>
-            <img src="images/photo.png" alt="Portrait of Abhinand Shah" loading="lazy">
+            <!-- <div class="map-tick tick-nw"><span>26.47°N</span></div>
+            <div class="map-tick tick-ne"><span>87.30°E</span></div> -->
+            <img src="images/photo.webp" alt="Portrait of Abhinand Shah" loading="lazy">
           </div>
           <p class="portrait-caption">Abhinand Shah<br><span>GIS Analyst · Biratnagar, Nepal</span></p>
         </div>
@@ -524,9 +538,9 @@
     <div class="footer-inner">
 <div class="logo">
   <a href="/" aria-label="Home">
-    <img src="images/logo-black.png" class="logo-img logo-light-theme" alt="Abhinand Shah logo" width="100" height="100">
+    <img src="images/logo-black.webp" class="logo-img logo-light-theme" alt="Abhinand Shah logo" width="130" height="130">
     <!-- Automatically turns white logo in dark mode and dark logo in light mode -->
-    <img src="images/logo.white.webp" class="logo-img logo-dark-theme" alt="Abhinand Shah logo" width="100" height="100">
+    <img src="images/logo-white.webp" class="logo-img logo-dark-theme" alt="Abhinand Shah logo" width="130" height="130">
   </a>
 </div>
 
